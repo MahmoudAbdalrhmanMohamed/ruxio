@@ -1,0 +1,61 @@
+# Robots.txt for Ruxio (https://ruxio-site.vercel.app)
+# Web engineering studio & creators of Resux framework
+
+User-agent: *
+Allow: /
+Allow: /resux
+Allow: /work
+Allow: /services
+Allow: /blog
+Allow: /contact
+Allow: /ar
+Allow: /ar/resux
+Allow: /ar/work
+Allow: /ar/services
+Allow: /ar/blog
+Allow: /ar/contact
+Allow: /images/
+Allow: /fonts/
+Allow: /styles.css
+Disallow: /__resux/
+Disallow: /api/
+
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+# AI Search & Retrieval Crawlers (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /__resux/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://ruxio-site.vercel.app/sitemap.xml

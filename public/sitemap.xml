@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- English Routes (Default Locale) -->
+  <url>
+    <loc>https://ruxio-site.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/resux</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/resux" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/resux" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/resux" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/services" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/services" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/work" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/work" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/work" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/contact" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/blog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/blog" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Arabic Routes (ar Locale) -->
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar/resux</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/resux" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/resux" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/resux" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/services" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/services" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/work" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/work" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/work" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/contact" />
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ruxio-site.vercel.app/ar/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ruxio-site.vercel.app/blog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ruxio-site.vercel.app/ar/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ruxio-site.vercel.app/blog" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

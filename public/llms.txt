@@ -1,0 +1,26 @@
+# Ruxio
+
+> Ruxio is a web engineering studio led by Mahmoud Abdelrahman, creator of Resux (`resuxjs`), an open-source HTML-first resumable web framework built around Vue-like single-file components, file-based routing, Nitro & H3 SSR, and native Arabic RTL / English LTR support.
+
+## Core Pages
+
+- [Home (English Default)](https://ruxio-site.vercel.app/): Studio overview, Resux architecture, verified projects, capabilities, and contact channels.
+- [Home (Arabic RTL)](https://ruxio-site.vercel.app/ar): Full Arabic RTL homepage.
+- [Resux Framework](https://ruxio-site.vercel.app/resux): Breakdown of HTML-first resumability, serialized DOM state, native `resux:i18n`, and CLI quickstart.
+- [Engineering Services](https://ruxio-site.vercel.app/services): Core Web Vitals optimization, Technical SEO, authentic bilingual RTL/LTR localization, and Vue/Nuxt/Resux builds.
+- [Work & Live Projects](https://ruxio-site.vercel.app/work): Verified open-source repositories and live deployments on Vercel and GitHub Pages.
+- [Engineering Blog](https://ruxio-site.vercel.app/blog): Technical articles in English and Arabic (/ar/blog) covering Resux resumability, Edge Cache-Control patterns, RTL engineering, and SEO/GEO.
+- [Contact Ruxio](https://ruxio-site.vercel.app/contact): Direct inquiries via `mahnoudhouda5632523@gmail.com`, LinkedIn, and GitHub.
+
+## Open Source & Live Deployments
+
+- [Resux Framework (GitHub)](https://github.com/MahmoudAbdalrhmanMohamed/resux): Compiler, SSR runtime, router, i18n, and CLI source code.
+- [Resux npm Package](https://www.npmjs.com/package/resuxjs): Official npm package distribution.
+- [Resux Official Documentation](https://mahmoudabdalrhmanmohamed.github.io/resux-docs/): Guidebooks, reference APIs, and examples.
+- [Athar Perfume](https://athar-ivory.vercel.app): Arabic fragrance catalog built with Resux ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/ATHAR)).
+- [Al-Hussein Legal Chambers Portfolio](https://alhussein-legal-chambers-portfolio.vercel.app): Bilingual Arabic-first legal portfolio & CV ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/alhussein-legal-chambers-portfolio)).
+- [El-Hassan Portfolio & ATS CV](https://el-hassan-resux-portfolio.vercel.app): Food quality specialist portfolio & downloadable ATS CV ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/Hassan)).
+- [Khatwa Academy LMS](https://khatwa-lms.vercel.app): Bilingual Arabic/English engineering academy built with Resux featuring 8 interactive code lessons, study-notes Markdown export, persisted progress, and an 8-question exam ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/khatwa-lms)).
+- [Qalam Press](https://qalam-press.vercel.app): Searchable bilingual web engineering digital journal with 6 long-form articles, code snippets, persisted reading bookmarks, and BlogPosting schema ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/qalam-press)).
+- [Miqyas Web Vitals](https://miqyas-vitals.vercel.app): Live public-URL SEO & RTL server auditor (`/api/audit`), Web Vitals payload/RTT budget simulator, and persisted Markdown checklist ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/miqyas-vitals)).
+- [Resux Lab](https://github.com/MahmoudAbdalrhmanMohamed/resux-lab): Open-source compatibility and feature test bench.

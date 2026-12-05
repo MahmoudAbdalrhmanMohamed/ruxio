@@ -1,0 +1,80 @@
+# Ruxio: Comprehensive Technical & Entity Documentation
+
+## 1. Brand & Organization Identity
+
+- **Name**: Ruxio
+- **Legal Entity**: Ruxio Web Engineering Studio
+- **Founder / Lead Engineer**: Mahmoud Abdelrahman ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed) · [LinkedIn](https://www.linkedin.com/in/mahmoud-full-stack))
+- **Official Domain**: https://ruxio-site.vercel.app
+- **Contact Email**: mahnoudhouda5632523@gmail.com
+- **Primary Focus**: HTML-first Web Engineering, Core Web Vitals Optimization, Technical SEO, Resux Resumable Architecture, and Native Arabic RTL / English LTR Web Systems.
+- **Location**: Cairo, Egypt — collaborating remotely worldwide in Arabic and English.
+
+---
+
+## 2. The Resux Framework (`resuxjs`)
+
+- **Repository**: https://github.com/MahmoudAbdalrhmanMohamed/resux
+- **Documentation**: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+- **Package**: https://www.npmjs.com/package/resuxjs
+
+### Core Model
+1. **Server Rendering**: Routes compile to finished HTML on the server via Nitro and H3 so content, images, and metadata are immediately readable by users and crawlers.
+2. **Serialized State**: Reactive scopes and component boundaries are encoded directly into HTML attributes rather than forcing the browser to re-run full initialization.
+3. **On-Demand Handlers**: A lightweight root listener handles events and fetches interaction chunks strictly when clicked or submitted.
+4. **Native Localization (`resux:i18n`)**: Built-in routing strategy (`prefix_except_default`) serving English at `/` and Arabic RTL at `/ar/*`, emitting automatic canonical and hreflang tags.
+
+---
+
+## 3. Verified Live Projects & Open-Source Repositories
+
+1. **Resux Framework (`resux`)**
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux
+   - Docs: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+   - npm: https://www.npmjs.com/package/resuxjs
+   - Summary: Compiler, resumable SSR runtime on Nitro & H3, file-based routing, built-in `resux:i18n`, `resux:security`, `resux:performance`, and CLI.
+
+2. **Athar Perfume (`ATHAR`)**
+   - Live: https://athar-ivory.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/ATHAR
+   - Summary: Static edge Resux fragrance storefront and catalog featuring Arabic/English product cards and direct WhatsApp ordering.
+
+3. **Al-Hussein Legal Chambers (`alhussein-legal-chambers-portfolio`)**
+   - Live: https://alhussein-legal-chambers-portfolio.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/alhussein-legal-chambers-portfolio
+   - Summary: Bilingual Arabic-first (RTL default) and English (LTR) legal portfolio and CV built with Resux, localized routing, View Transitions, custom legal SVG icons, and Light/Dark judicial themes.
+
+4. **El-Hassan Portfolio & ATS CV (`Hassan`)**
+   - Live: https://el-hassan-resux-portfolio.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/Hassan
+   - Summary: Resume-first Resux + Vue Island portfolio for a Food Quality & Safety specialist (ISO 22000, HACCP, GMP) with downloadable PDF/DOCX CV, Schema.org Person JSON-LD, and llms.txt.
+
+5. **Resux Documentation (`resux-docs`) & Resux Lab (`resux-lab`)**
+   - Live Docs: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+   - Docs Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux-docs
+   - Lab Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux-lab
+   - Summary: Public VitePress documentation site alongside the open-source compatibility bench exercising SSR async data, routing, middleware, layouts, Vue islands, and `resuxjs/ui`.
+
+6. **Khatwa Academy (`khatwa-lms`)**
+   - Live: https://khatwa-lms.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/khatwa-lms
+   - Summary: Bilingual Arabic (RTL) and English (LTR) micro-learning platform built with Resux (`resuxjs@^1.4.0`), featuring 4 tracks, 8 hands-on interactive code lessons, Markdown study-notes export, browser-persisted progress, and an 8-question exam with answer review and best-score persistence.
+
+7. **Qalam Press (`qalam-press`)**
+   - Live: https://qalam-press.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/qalam-press
+   - Summary: Bilingual digital engineering journal built with Resux (`resuxjs@^1.4.0`), pairing serif Latin typography (`Newsreader`) with `IBM Plex Sans Arabic`, 6 multi-section long-form articles, live keyword search and topic filtering, persisted reading bookmarks, and Schema.org `BlogPosting` structured data.
+
+8. **Miqyas Web Vitals (`miqyas-vitals`)**
+   - Live: https://miqyas-vitals.vercel.app
+   - Repo: https://github.com/MahmoudAbdalrhmanMohamed/miqyas-vitals
+   - Summary: Interactive bilingual Web Vitals and Technical SEO workbench built with Resux (`resuxjs@^1.4.0`), featuring a live SSRF-protected public-URL auditor (`/api/audit`), Wi-Fi/4G/3G payload budget simulator, and persisted 8-point RTL/SEO checklist with Markdown export.
+
+---
+
+## 4. Search & Crawl Configuration
+
+- Canonical production domain: `https://ruxio-site.vercel.app`
+- XML Sitemap: `https://ruxio-site.vercel.app/sitemap.xml`
+- Robots directives: `https://ruxio-site.vercel.app/robots.txt`
+- Search Verification Hooks: `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` environment variables supported in `resux.config.ts`.
