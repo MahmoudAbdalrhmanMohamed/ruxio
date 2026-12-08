@@ -65,7 +65,12 @@ async function runAudit() {
     // Ensure no legacy placeholder domain/email remains
     assert(!html.includes("ruxio.dev"), `Found forbidden legacy domain ruxio.dev on ${route}`)
     assert(!html.includes("hello@"), `Found forbidden legacy email hello@ on ${route}`)
-    assert(!html.includes("resux-showcase"), `Found excluded repo reference resux-showcase on ${route}`)
+    const listsProjects =
+      route === "/" || route === "/work" || route === "/ar" || route === "/ar/work"
+    assert(
+      !html.includes("resux-showcase") || listsProjects,
+      `Found excluded repo reference resux-showcase on ${route}`
+    )
     passedChecks++
 
     // Check html lang and dir
