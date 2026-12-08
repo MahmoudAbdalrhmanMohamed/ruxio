@@ -9,7 +9,7 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/mahmoud-full-stack"
 export const RESUX_REPO_URL = "https://github.com/MahmoudAbdalrhmanMohamed/resux"
 export const RESUX_DOCS_URL = "https://mahmoudabdalrhmanmohamed.github.io/resux-docs/"
 export const RESUX_NPM_URL = "https://www.npmjs.com/package/resuxjs"
-export const RESUX_VERSION = "0.4.0-beta.8"
+export const RESUX_VERSION = "1.7.0"
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/ruxio-og.jpg`
 export const DEFAULT_LOGO = `${SITE_URL}/images/ruxio-logo.png`
@@ -265,6 +265,33 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     liveLabelEn: "Live site →",
     liveLabelAr: "الموقع المباشر ←",
     repoUrl: `${GITHUB_PROFILE_URL}/miqyas-vitals`
+  },
+  {
+    slug: "nun-studio",
+    categoryEn: "Resux Demo Storefront",
+    categoryAr: "متجر تجريبي مبني بإطار Resux",
+    shortLabelEn: "NŪN Studio",
+    shortLabelAr: "استوديو نون",
+    titleEn: "NŪN: A Working Storefront Demo for a Cairo Studio, Built with Resux",
+    titleAr: "نون: متجر تجريبي كامل لاستوديو في القاهرة، مبني بإطار Resux",
+    summaryEn:
+      "A demo storefront built with Resux for a fictional ceramics studio in Fustat, Cairo, published to show the framework carrying a shop the way a real one runs: server-rendered catalogue and product pages, filters that refetch and patch the grid without a page load, and a cart, checkout and order tracking where prices, discounts, shipping and totals are computed only on the server. 10 objects across 3 collections, EGP pricing, promo codes and per-city shipping quotes. This is a Resux demonstration, not client work.",
+    summaryAr:
+      "متجر تجريبي مبني بإطار Resux لاستوديو خزف خيالي في الفسطاط بالقاهرة، منشور ليعرض الإطار وهو يدير متجراً كمتجر حقيقي: صفحات كتالوج ومنتجات تُصيَّر على الخادم، وفلاتر تعيد جلب البيانات وتحدّث الشبكة دون إعادة تحميل الصفحة، وسلة ودفع وتتبع للطلبات تُحسب فيها الأسعار والخصومات والشحن والإجماليات على الخادم وحده. عشرة منتجات في ثلاث مجموعات، بأسعار بالجنيه المصري وكوبونات خصم وتسعير شحن لكل مدينة. هذا عرض تجريبي لإطار Resux وليس عملاً لعميل.",
+    shortSummaryEn:
+      "Demo shop built with Resux for a fictional Cairo studio: server-priced cart and checkout, filterable catalogue, order tracking.",
+    shortSummaryAr:
+      "متجر تجريبي بإطار Resux لاستوديو خيالي في القاهرة: سلة ودفع بحساب الخادم، وكتالوج بفلاتر، وتتبع للطلبات.",
+    highlights: [
+      { value: "10 Objects", labelEn: "3 Collections", labelAr: "ثلاث مجموعات" },
+      { value: "Server", labelEn: "Priced Cart", labelAr: "السلة بحساب الخادم" },
+      { value: "Cart", labelEn: "Promos & Shipping", labelAr: "كوبونات وشحن" }
+    ],
+    tags: ["Resux", "Demo Store", "Server-side Pricing", "Cart & Checkout"],
+    liveUrl: "https://nun-studio.vercel.app",
+    liveLabelEn: "Live demo →",
+    liveLabelAr: "العرض المباشر ←",
+    repoUrl: `${GITHUB_PROFILE_URL}/resux-showcase`
   }
 ]
 
