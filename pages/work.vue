@@ -11,8 +11,8 @@ const seo = buildPageSeo({
     ? "الأعمال ومشاريع Resux المفتوحة المصدر والحية | Ruxio"
     : "Work & Open-Source Resux Projects | GitHub & Live Builds | Ruxio",
   description: isAr
-    ? "استكشف مشاريع ومستودعات Resux الحية من Ruxio: إطار Resux، ومنصة خطوة التعليمية، ومجلة قلم، وأداة مقياس للأداء، وأثر للعطور، ومواقع المحاماة والسيرة الذاتية."
-    : "Explore verified Resux projects by Ruxio: the Resux framework, Khatwa LMS, Qalam Press, Miqyas Vitals, Athar Perfume, legal portfolios, and docs.",
+    ? "استكشف مشاريع Resux من Ruxio: إطار Resux، وخطوة التعليمية، ومجلة قلم، ومقياس للأداء، وأثر للعطور، ومواقع المحاماة والسيرة الذاتية، ومتجر «نون» التجريبي المبني بإطار Resux."
+    : "Resux projects by Ruxio: the Resux framework, Khatwa LMS, Qalam Press, Miqyas Vitals, Athar Perfume, legal portfolios, docs, and NŪN, a demo storefront.",
   keywords:
     "Resux projects, Ruxio work, live Resux websites, GitHub MahmoudAbdalrhmanMohamed, bilingual Arabic English websites, HTML-first web engineering",
   path: localePath("/work"),
