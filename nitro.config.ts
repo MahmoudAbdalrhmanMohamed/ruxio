@@ -9,18 +9,32 @@ function getServerPlugins(): string[] {
     .map((f) => path.join(dir, f));
 }
 
+function getResuxGeneratedPlugins(): string[] {
+  const files = ["resux-halal-guard.ts", "resux-public-range.ts"].map((name) => path.resolve(".resux-nitro/plugins", name));
+  return files.filter((file) => existsSync(file));
+}
+
 export default {
+  alias: {
+    "@": process.cwd(),
+    "~": process.cwd()
+  },
   compatibilityDate: "2026-05-02",
   // Resux uses top-level /plugins, /modules, and /middleware for app features.
   // Nitro auto-scans these folders too, so exclude them from Nitro scanning.
-  ignore: ["plugins/**", "modules/**", "middleware/**"],
+  ignore: ["plugins/**", "modules/**", "middleware/**", "api/**", "routes/**"],
   // Keep Nitro discovery scoped to the generated adapter directory.
   scanDirs: [".resux-nitro"],
-  plugins: getServerPlugins(),
+plugins: [...getResuxGeneratedPlugins(), ...getServerPlugins()],
   publicAssets: [
     {
       dir: "public",
       baseURL: "/"
+    },
+    {
+      dir: ".resux/public",
+      baseURL: "/",
+      fallthrough: true
     },
     {
       dir: ".resux/client",
@@ -53,32 +67,32 @@ export default {
     },
     "/__resux/handlers/**": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/plugins/**": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/middleware/**": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/vue-islands/**": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/runtime-client.mjs": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/client-enhancements.mjs": {
       headers: {
-        "cache-control": "public, max-age=0, must-revalidate"
+        "cache-control": "no-store"
       }
     },
     "/__resux/chunks/**": {
@@ -95,7 +109,7 @@ export default {
       headers: {
         "cache-control": "public, max-age=31536000, immutable"
       }
-    },
+    },    "/__resux/runtime/**": { headers: { "cache-control": "public, max-age=31536000, immutable" } },
     "/api/**": {
       headers: {
         "cache-control": "no-store"
