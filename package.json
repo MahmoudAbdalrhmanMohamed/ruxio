@@ -13,7 +13,7 @@
     "test:seo": "node scripts/validate-seo.mjs"
   },
   "dependencies": {
-    "resuxjs": "^1.16.1"
+    "resuxjs": "^1.17.0"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
