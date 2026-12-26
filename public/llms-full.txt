@@ -15,7 +15,7 @@
 ## 2. The Resux Framework (`resuxjs`)
 
 - **Repository**: https://github.com/MahmoudAbdalrhmanMohamed/resux
-- **Documentation**: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+- **Documentation**: https://resux-docs.vercel.app/
 - **Package**: https://www.npmjs.com/package/resuxjs
 
 ### Core Model
@@ -30,7 +30,7 @@
 
 1. **Resux Framework (`resux`)**
    - Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux
-   - Docs: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+   - Docs: https://resux-docs.vercel.app/
    - npm: https://www.npmjs.com/package/resuxjs
    - Summary: Compiler, resumable SSR runtime on Nitro & H3, file-based routing, built-in `resux:i18n`, `resux:security`, `resux:performance`, and CLI.
 
@@ -50,7 +50,7 @@
    - Summary: Resume-first Resux + Vue Island portfolio for a Food Quality & Safety specialist (ISO 22000, HACCP, GMP) with downloadable PDF/DOCX CV, Schema.org Person JSON-LD, and llms.txt.
 
 5. **Resux Documentation (`resux-docs`) & Resux Lab (`resux-lab`)**
-   - Live Docs: https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+   - Live Docs: https://resux-docs.vercel.app/
    - Docs Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux-docs
    - Lab Repo: https://github.com/MahmoudAbdalrhmanMohamed/resux-lab
    - Summary: Public VitePress documentation site alongside the open-source compatibility bench exercising SSR async data, routing, middleware, layouts, Vue islands, and `resuxjs/ui`.
