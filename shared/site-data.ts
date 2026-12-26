@@ -7,7 +7,7 @@ export const CONTACT_EMAIL = "mahnoudhouda5632523@gmail.com"
 export const GITHUB_PROFILE_URL = "https://github.com/MahmoudAbdalrhmanMohamed"
 export const LINKEDIN_URL = "https://www.linkedin.com/in/mahmoud-full-stack"
 export const RESUX_REPO_URL = "https://github.com/MahmoudAbdalrhmanMohamed/resux"
-export const RESUX_DOCS_URL = "https://mahmoudabdalrhmanmohamed.github.io/resux-docs/"
+export const RESUX_DOCS_URL = "https://resux-docs.vercel.app/"
 export const RESUX_NPM_URL = "https://www.npmjs.com/package/resuxjs"
 export const RESUX_VERSION = "1.7.0"
 
