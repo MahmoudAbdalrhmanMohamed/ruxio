@@ -16,7 +16,7 @@
 
 - [Resux Framework (GitHub)](https://github.com/MahmoudAbdalrhmanMohamed/resux): Compiler, SSR runtime, router, i18n, and CLI source code.
 - [Resux npm Package](https://www.npmjs.com/package/resuxjs): Official npm package distribution.
-- [Resux Official Documentation](https://mahmoudabdalrhmanmohamed.github.io/resux-docs/): Guidebooks, reference APIs, and examples.
+- [Resux Official Documentation](https://resux-docs.vercel.app/): Guidebooks, reference APIs, and examples.
 - [Athar Perfume](https://athar-ivory.vercel.app): Arabic fragrance catalog built with Resux ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/ATHAR)).
 - [Al-Hussein Legal Chambers Portfolio](https://alhussein-legal-chambers-portfolio.vercel.app): Bilingual Arabic-first legal portfolio & CV ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/alhussein-legal-chambers-portfolio)).
 - [El-Hassan Portfolio & ATS CV](https://el-hassan-resux-portfolio.vercel.app): Food quality specialist portfolio & downloadable ATS CV ([GitHub](https://github.com/MahmoudAbdalrhmanMohamed/Hassan)).
