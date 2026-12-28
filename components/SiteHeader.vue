@@ -1,9 +1,7 @@
 <script setup lang="ts">
-import { useI18n, useLocalePath, useSwitchLocalePath } from "resuxjs/i18n"
+import { useLocalePath } from "resuxjs/i18n"
 
-const { locale } = useI18n()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
 
 function toggleTheme() {
   const root = globalThis.document.documentElement
@@ -13,23 +11,6 @@ function toggleTheme() {
     globalThis.document.cookie = `rx-theme=${next}; path=/; max-age=31536000; SameSite=Lax`
   } catch {}
   root.dataset.theme = next
-}
-
-function toggleLang() {
-  const root = globalThis.document.documentElement
-  const currentLang = locale.value || root.lang || "en"
-  const next = currentLang === "ar" ? "en" : "ar"
-  try {
-    globalThis.localStorage.setItem("rx-lang", next)
-    globalThis.document.cookie = `rx-lang=${next}; path=/; max-age=31536000; SameSite=Lax`
-    if (globalThis.window) {
-      const target = switchLocalePath(next)
-      globalThis.window.location.href = target
-      return
-    }
-  } catch {}
-  root.lang = next
-  root.dir = next === "ar" ? "rtl" : "ltr"
 }
 </script>
 
@@ -58,10 +39,7 @@ function toggleLang() {
       </nav>
 
       <div class="controls">
-        <button class="icon-btn lang-btn" type="button" @click="toggleLang" aria-label="Toggle language">
-          <span class="en" lang="ar">العربية</span>
-          <span class="ar" lang="en">English</span>
-        </button>
+        <LocaleSwitcher />
         <button class="icon-btn theme-btn" type="button" @click="toggleTheme" aria-label="Toggle theme">
           <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" />
