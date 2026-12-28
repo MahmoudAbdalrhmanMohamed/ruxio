@@ -57,6 +57,9 @@ export default defineResuxPlugin(() => {
     (e) => {
       const target = (e.target as HTMLElement | null)?.closest("a")
       if (!target) return
+      // The locale switcher's anchors already point at the other language's URL, and the framework builds that URL
+      // from the locale strategy. Rewriting them here would send the "English" link on an Arabic page back to /ar.
+      if (target.closest(".resux-locale-switcher") || target.hasAttribute("hreflang")) return
       const href = target.getAttribute("href")
       if (
         !href ||
