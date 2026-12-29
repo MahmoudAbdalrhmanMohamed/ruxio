@@ -197,7 +197,18 @@ button { font: inherit; color: inherit; }
   font-size: var(--step--1); font-weight: 500; transition: border-color .15s, background-color .15s;
 }
 .icon-btn:hover { border-color: var(--accent); }
-.lang-btn { min-width: 5.4rem; }
+/* Language switcher: resuxjs's LocaleSwitcher renders one anchor per locale, so every page carries a real link to
+   the other language. The current locale's link is hidden, leaving the single pill this header had before. */
+.resux-locale-switcher ul { display: flex; gap: .5rem; }
+.resux-locale-switcher a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.5rem; min-width: 5.4rem; padding: 0 .8rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  font-size: var(--step--1); font-weight: 500; text-decoration: none; white-space: nowrap;
+  transition: border-color .15s, background-color .15s;
+}
+.resux-locale-switcher a:hover { border-color: var(--accent); }
+.resux-locale-switcher a[aria-current="true"] { display: none; }
 .theme-btn { padding: 0; }
 .theme-btn svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .theme-btn .i-moon { fill: currentColor; stroke: none; }
